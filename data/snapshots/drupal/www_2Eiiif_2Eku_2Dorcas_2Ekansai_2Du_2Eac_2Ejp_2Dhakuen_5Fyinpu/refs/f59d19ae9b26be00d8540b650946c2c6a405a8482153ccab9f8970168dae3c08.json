@@ -1,0 +1,33 @@
+{
+   "source" : {
+      "files" : {
+         "image:1" : {
+            "name" : "hakuen_yinpu_70AB_a.jpeg",
+            "sha256" : "b917a7226c212393098b3ff116a5196a710b2693bc83fb0dfa5903973fdfc0bb"
+         },
+         "image:2" : {
+            "name" : "hakuen_yinpu_70B_b.jpeg",
+            "sha256" : "587eb45c6626306c25345db7d9ff6494791dfaf84fb65eadea6621d8582d7eba"
+         },
+         "image:3" : {
+            "name" : "hakuen_yinpu_70B_c.jpeg",
+            "sha256" : "3a2f60aa9c1a590472c0bf3b30507abb82dcaff3a168ff0a6c4a83841e1fde23"
+         },
+         "meta:drupal.json" : {
+            "sha256" : "f50ab2027581793c70781d34aaf37cee9dd9952265ed9821a6bfc6315099439e"
+         },
+         "meta:manifest.json" : {
+            "sha256" : "b45201204517e22fc2e9e211ab396296620a04bd04672cf361a16bce768a48b3"
+         },
+         "meta:page.html" : {
+            "sha256" : "904bc7c198f2f4fea0c8e2e9aa88db76230edcda09d2d3c4b3513691a4c018e5"
+         },
+         "package" : {
+         }
+      },
+      "skip_other_files" : 1,
+      "type" : "drupal",
+      "url" : "https://www.iiif.ku-orcas.kansai-u.ac.jp/hakuen_yinpu/70b"
+   },
+   "type" : "packref"
+}

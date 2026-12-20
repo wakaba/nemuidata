@@ -3,6 +3,9 @@
       "files" : {
          "file:r:dcatus-dataset_2Eaddress_2Dbr_2Edigital_2Ego_2Ejp" : {
             "url" : "mirror-dcatus-dataset_2Eaddress_2Dbr_2Edigital_2Ego_2Ejp.jsonl"
+         },
+         "file:r:drupal-www_2Eiiif_2Eku_2Dorcas_2Ekansai_2Du_2Eac_2Ejp_2Dhakuen_5Fyinpu" : {
+            "url" : "mirror-drupal-www_2Eiiif_2Eku_2Dorcas_2Ekansai_2Du_2Eac_2Ejp_2Dhakuen_5Fyinpu.jsonl"
          }
       },
       "type" : "files"

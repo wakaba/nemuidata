@@ -33,6 +33,18 @@
          "site_type" : "dcatus"
       }
    },
+   "drupal" : {
+      "www_2Eiiif_2Eku_2Dorcas_2Ekansai_2Du_2Eac_2Ejp_2Dhakuen_5Fyinpu" : {
+         "esite_name" : "www_2Eiiif_2Eku_2Dorcas_2Ekansai_2Du_2Eac_2Ejp_2Dhakuen_5Fyinpu",
+         "site_name" : "www.iiif.ku-orcas.kansai-u.ac.jp-hakuen_yinpu",
+         "site_opts" : {
+            "tags" : [
+               "iiif"
+            ]
+         },
+         "site_type" : "drupal"
+      }
+   },
    "packref" : {
       "legal" : {
          "esite_name" : "legal",

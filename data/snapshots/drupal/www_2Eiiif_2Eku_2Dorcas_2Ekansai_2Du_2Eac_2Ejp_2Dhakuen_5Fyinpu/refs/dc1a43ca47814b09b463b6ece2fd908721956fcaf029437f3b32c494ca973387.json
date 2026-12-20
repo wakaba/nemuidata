@@ -1,0 +1,37 @@
+{
+   "source" : {
+      "files" : {
+         "image:1" : {
+            "name" : "hakuen_yinpu_80ABC_a1.jpeg",
+            "sha256" : "af1a451f958bc6f15cdbdd83d092e35cfa519887e82ddbdfe045ed629ec37e98"
+         },
+         "image:2" : {
+            "name" : "hakuen_yinpu_80ABC_a2.jpeg",
+            "sha256" : "1e4dc854671a1326f78b76a03c9681e03e414adca81d851b215187afa8ac2e6b"
+         },
+         "image:3" : {
+            "name" : "hakuen_yinpu_80C_b.jpeg",
+            "sha256" : "1854258fa2e7a4c3d1d68b147e416fb2305ddc063d7c9327ed668362d462f437"
+         },
+         "image:4" : {
+            "name" : "hakuen_yinpu_80C_c.jpeg",
+            "sha256" : "e1150233728087af8f7605fc969b8f6740046b8f3b6d942ef7d2d67f3f88f51c"
+         },
+         "meta:drupal.json" : {
+            "sha256" : "c4935c77fd2397efa8a1278a19e94eaeb6c20bda14a894e380d13a66a5a8874f"
+         },
+         "meta:manifest.json" : {
+            "sha256" : "588bfb269849413249439c2cb4da6346202df1baed15a18d3fb7b00f7cc3993b"
+         },
+         "meta:page.html" : {
+            "sha256" : "ab44ec3c6ad2437454b772706dca3916adfcc9dc8e975e9950dea67e634befb5"
+         },
+         "package" : {
+         }
+      },
+      "skip_other_files" : 1,
+      "type" : "drupal",
+      "url" : "https://www.iiif.ku-orcas.kansai-u.ac.jp/hakuen_yinpu/80c"
+   },
+   "type" : "packref"
+}

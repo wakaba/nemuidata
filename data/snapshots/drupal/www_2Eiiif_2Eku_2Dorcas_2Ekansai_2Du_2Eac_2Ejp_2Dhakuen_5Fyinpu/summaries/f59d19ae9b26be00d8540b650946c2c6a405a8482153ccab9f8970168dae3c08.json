@@ -1,0 +1,170 @@
+{
+   "files" : {
+      "image:1" : {
+         "desc" : "",
+         "file_name" : "hakuen_yinpu_70AB_a.jpeg",
+         "length" : 652176,
+         "mime" : "image/jpeg",
+         "sha256" : "b917a7226c212393098b3ff116a5196a710b2693bc83fb0dfa5903973fdfc0bb",
+         "time" : 1797761210,
+         "title" : "",
+         "type" : "file",
+         "url" : "https://www.iiif.ku-orcas.kansai-u.ac.jp/iiif/2/hakuen_yinpu%2F70AB_a.tif/full/max/0/default.jpg"
+      },
+      "image:2" : {
+         "desc" : "",
+         "file_name" : "hakuen_yinpu_70B_b.jpeg",
+         "length" : 1261808,
+         "mime" : "image/jpeg",
+         "sha256" : "587eb45c6626306c25345db7d9ff6494791dfaf84fb65eadea6621d8582d7eba",
+         "time" : 1797761214,
+         "title" : "",
+         "type" : "file",
+         "url" : "https://www.iiif.ku-orcas.kansai-u.ac.jp/iiif/2/hakuen_yinpu%2F70B_b.tif/full/max/0/default.jpg"
+      },
+      "image:3" : {
+         "desc" : "",
+         "file_name" : "hakuen_yinpu_70B_c.jpeg",
+         "length" : 29104,
+         "mime" : "image/jpeg",
+         "sha256" : "3a2f60aa9c1a590472c0bf3b30507abb82dcaff3a168ff0a6c4a83841e1fde23",
+         "time" : 1797761217,
+         "title" : "",
+         "type" : "file",
+         "url" : "https://www.iiif.ku-orcas.kansai-u.ac.jp/iiif/2/hakuen_yinpu%2F70B_c.tif/full/max/0/default.jpg"
+      },
+      "meta:drupal.json" : {
+         "desc" : "",
+         "length" : 337,
+         "mime" : "application/json",
+         "sha256" : "f50ab2027581793c70781d34aaf37cee9dd9952265ed9821a6bfc6315099439e",
+         "time" : 1797761208,
+         "title" : "",
+         "type" : "meta",
+         "url" : "https://www.iiif.ku-orcas.kansai-u.ac.jp/yinpu/export/json/136159"
+      },
+      "meta:manifest.json" : {
+         "desc" : "",
+         "length" : 2967,
+         "mime" : "application/json",
+         "sha256" : "b45201204517e22fc2e9e211ab396296620a04bd04672cf361a16bce768a48b3",
+         "time" : 1797761209,
+         "title" : "",
+         "type" : "meta",
+         "url" : "https://www.iiif.ku-orcas.kansai-u.ac.jp/iiif/yinpu/136159/manifest.json"
+      },
+      "meta:page.html" : {
+         "desc" : "",
+         "length" : 17102,
+         "mime" : "text/html; charset=utf-8",
+         "sha256" : "904bc7c198f2f4fea0c8e2e9aa88db76230edcda09d2d3c4b3513691a4c018e5",
+         "time" : 1797761206,
+         "title" : "",
+         "type" : "meta",
+         "url" : "https://www.iiif.ku-orcas.kansai-u.ac.jp/hakuen_yinpu/70b"
+      }
+   },
+   "legal" : {
+      "is_free" : "free",
+      "legal" : [
+         {
+            "dir" : "ltr",
+            "full_url" : "https://creativecommons.org/publicdomain/mark/1.0/",
+            "is_free" : "free",
+            "key" : "CC-PDM-1.0",
+            "label" : "Public Domain Mark 1.0 Universal",
+            "lang" : "en",
+            "source_type" : "package",
+            "source_url" : "https://www.iiif.ku-orcas.kansai-u.ac.jp/iiif/yinpu/136159/manifest.json",
+            "type" : "license",
+            "writing_mode" : "horizontal-tb"
+         },
+         {
+            "dir" : "ltr",
+            "full_url" : "https://creativecommons.org/publicdomain/mark/1.0/",
+            "is_free" : "free",
+            "key" : "CC-PDM-1.0",
+            "label" : "Public Domain Mark 1.0 Universal",
+            "lang" : "en",
+            "source_type" : "package",
+            "source_url" : "https://www.iiif.ku-orcas.kansai-u.ac.jp/hakuen_yinpu/70b",
+            "type" : "license",
+            "writing_mode" : "horizontal-tb"
+         },
+         {
+            "dir" : "ltr",
+            "full_url" : "https://www.iiif.ku-orcas.kansai-u.ac.jp/reuse",
+            "is_free" : "free",
+            "key" : "-ddsd-terms-www.iiif.ku-orcas.kansai-u.ac.jp",
+            "label" : "二次利用に際してのお願い",
+            "lang" : "ja",
+            "notice" : {
+               "holder" : {
+                  "dir" : "ltr",
+                  "lang" : "ja",
+                  "value" : "関西大学デジタルアーカイブ",
+                  "writing_mode" : "horizontal-tb"
+               },
+               "need_modified_flag" : 1,
+               "template" : {
+                  "dir" : "ltr",
+                  "lang" : "ja",
+                  "value" : "『{title}』（関西大学デジタルアーカイブ. \u003C{url}>.より転載）を加工して作成",
+                  "writing_mode" : "horizontal-tb"
+               },
+               "template_not_modified" : {
+                  "dir" : "ltr",
+                  "lang" : "ja",
+                  "value" : "『{title}』（関西大学デジタルアーカイブ. \u003C{url}>.より転載）",
+                  "writing_mode" : "horizontal-tb"
+               },
+               "title" : {
+                  "dir" : "auto",
+                  "lang" : "ja",
+                  "value" : "七香齋",
+                  "writing_mode" : "horizontal-tb"
+               },
+               "url" : "https://www.iiif.ku-orcas.kansai-u.ac.jp/hakuen_yinpu/70b"
+            },
+            "source_type" : "site",
+            "source_url" : "http://www.iiif.ku-orcas.kansai-u.ac.jp/reuse",
+            "type" : "site_terms",
+            "writing_mode" : "horizontal-tb"
+         },
+         {
+            "dir" : "ltr",
+            "is_free" : "neutral",
+            "key" : "-ddsd-disclaimer",
+            "lang" : "ja",
+            "notice" : {
+               "template" : {
+                  "dir" : "ltr",
+                  "lang" : "ja",
+                  "value" : "これらの法的な表示はソフトウェアにより機械的に抽出・生成したものです。ソフトウェアの制作者はその正確性、完全性、その他を一切保証しません。",
+                  "writing_mode" : "horizontal-tb"
+               }
+            },
+            "source_type" : "sniffer",
+            "type" : "disclaimer",
+            "writing_mode" : "horizontal-tb"
+         }
+      ]
+   },
+   "length" : 1963494,
+   "mirrorzip" : {
+      "length" : 1904306,
+      "set" : "free-2",
+      "sha256" : "383da5c4641a49ed429d041ebf6766247dfdf84bcd61906d68887574e7e7a367"
+   },
+   "package" : {
+      "author" : "",
+      "desc" : "",
+      "org" : "",
+      "page_url" : "https://www.iiif.ku-orcas.kansai-u.ac.jp/hakuen_yinpu/70b",
+      "tags" : [
+      ],
+      "time" : 1797761217,
+      "title" : "七香齋"
+   },
+   "ref_key_text" : "6\u001Cd8fdc05377ce1e3b007f0ada0a14a8b48d0905358ea010286fdbe6527457fbe2\u001Cfree\u001C0\u001C0"
+}
