@@ -1,7 +1,4 @@
 {
-   "changed_mirror_sets" : {
-      "nonfree-1" : 1
-   },
    "free_large_set" : "free-l4",
    "free_set" : "free-2",
    "mirror_sets" : {
