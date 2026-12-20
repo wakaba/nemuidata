@@ -1,0 +1,103 @@
+{
+   "broken" : 1,
+   "files" : {
+      "file:url:https://data.address-br.digital.go.jp/mt_town_fullset/city/mt_town_fullset_city142069.csv.zip" : {
+         "desc" : "",
+         "mime" : "application/zip",
+         "time" : 1773185004,
+         "title" : "ArcGIS GeoService",
+         "type" : "file",
+         "url" : "https://data.address-br.digital.go.jp/mt_town_fullset/city/mt_town_fullset_city142069.csv.zip"
+      },
+      "meta:dcat-us.json" : {
+         "desc" : "",
+         "length" : 1521,
+         "mime" : "application/json",
+         "sha256" : "ac5beba773f0eb879970714bf401553eb50a359dd1021e5c31e62ac5034b106b",
+         "title" : "神奈川県 小田原市 町字マスター（フルセット）",
+         "type" : "meta",
+         "url" : "https://www.arcgis.com/home/item.html?id=f016768f33de4dd29c7f079ba61bd5e1"
+      },
+      "meta:landing.html" : {
+         "desc" : "",
+         "length" : 42611,
+         "mime" : "text/html; charset=utf-8",
+         "sha256" : "790439323125e4740aee85bd88b86cccb167949a68abe059237f71cd8e10da2f",
+         "time" : 1797756758,
+         "title" : "",
+         "type" : "meta",
+         "url" : "https://dataset.address-br.digital.go.jp/documents/f016768f33de4dd29c7f079ba61bd5e1"
+      }
+   },
+   "legal" : {
+      "is_free" : "unknown",
+      "legal" : [
+         {
+            "dir" : "ltr",
+            "full_url" : "https://creativecommons.org/licenses/by/4.0/",
+            "is_free" : "free",
+            "key" : "CC-BY-4.0",
+            "label" : "Creative Commons Attribution 4.0 International",
+            "lang" : "en",
+            "license_url" : "https://creativecommons.org/licenses/by/4.0",
+            "notice" : {
+               "need_modified_flag" : 1,
+               "title" : {
+                  "dir" : "auto",
+                  "lang" : "",
+                  "value" : "神奈川県 小田原市 町字マスター（フルセット）",
+                  "writing_mode" : "horizontal-tb"
+               }
+            },
+            "source_type" : "package",
+            "source_url" : "https://dataset.address-br.digital.go.jp/api/feed/dcat-us/1.1.json",
+            "type" : "license",
+            "writing_mode" : "horizontal-tb"
+         },
+         {
+            "dir" : "auto",
+            "is_free" : "unknown",
+            "key" : "-ddsd-unknown",
+            "lang" : "",
+            "source_type" : "site",
+            "source_url" : "https://www.digital.go.jp/policies/base_registry_address_tos",
+            "type" : "site_terms",
+            "writing_mode" : "horizontal-tb"
+         },
+         {
+            "dir" : "ltr",
+            "is_free" : "neutral",
+            "key" : "-ddsd-disclaimer",
+            "lang" : "ja",
+            "notice" : {
+               "template" : {
+                  "dir" : "ltr",
+                  "lang" : "ja",
+                  "value" : "これらの法的な表示はソフトウェアにより機械的に抽出・生成したものです。ソフトウェアの制作者はその正確性、完全性、その他を一切保証しません。",
+                  "writing_mode" : "horizontal-tb"
+               }
+            },
+            "source_type" : "sniffer",
+            "type" : "disclaimer",
+            "writing_mode" : "horizontal-tb"
+         }
+      ]
+   },
+   "length" : 44132,
+   "mirrorzip" : {
+      "length" : 13922,
+      "set" : "nonfree-1",
+      "sha256" : "872d0d7aaf50f976f1da241b06e404e2007fddcdc07de9c19b93c56524999ba3"
+   },
+   "package" : {
+      "author" : "",
+      "desc" : "",
+      "org" : "",
+      "page_url" : "https://dataset.address-br.digital.go.jp/documents/f016768f33de4dd29c7f079ba61bd5e1",
+      "tags" : [
+      ],
+      "time" : 1797756760.13383,
+      "title" : "神奈川県 小田原市 町字マスター（フルセット）"
+   },
+   "ref_key_text" : "6\u001C90bfc2100f1239da0ec06d31fa5af0fb9670774b5864e1b4e3419d8e363f1b46\u001Cunknown\u001C0\u001C1"
+}

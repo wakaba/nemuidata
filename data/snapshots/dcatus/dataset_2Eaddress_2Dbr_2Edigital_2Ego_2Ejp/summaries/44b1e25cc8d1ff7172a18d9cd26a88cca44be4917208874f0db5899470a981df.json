@@ -1,0 +1,103 @@
+{
+   "broken" : 1,
+   "files" : {
+      "file:url:https://data.address-br.digital.go.jp/mt_town_fullset/city/mt_town_fullset_city382035.csv.zip" : {
+         "desc" : "",
+         "mime" : "application/zip",
+         "time" : 1773186418,
+         "title" : "ArcGIS GeoService",
+         "type" : "file",
+         "url" : "https://data.address-br.digital.go.jp/mt_town_fullset/city/mt_town_fullset_city382035.csv.zip"
+      },
+      "meta:dcat-us.json" : {
+         "desc" : "",
+         "length" : 1518,
+         "mime" : "application/json",
+         "sha256" : "8554369c6e92cc7cbf6c9eb61e0d645b26cc71953f384bd02989b77bce0f12ba",
+         "title" : "愛媛県 宇和島市 町字マスター（フルセット）",
+         "type" : "meta",
+         "url" : "https://www.arcgis.com/home/item.html?id=a2372ca106c94fd1b7c750968787d896"
+      },
+      "meta:landing.html" : {
+         "desc" : "",
+         "length" : 42602,
+         "mime" : "text/html; charset=utf-8",
+         "sha256" : "27435a1f9a0c5548ae1a076c922f1733c4ad8b84060700f502743768a7658b8c",
+         "time" : 1797756836,
+         "title" : "",
+         "type" : "meta",
+         "url" : "https://dataset.address-br.digital.go.jp/documents/a2372ca106c94fd1b7c750968787d896"
+      }
+   },
+   "legal" : {
+      "is_free" : "unknown",
+      "legal" : [
+         {
+            "dir" : "ltr",
+            "full_url" : "https://creativecommons.org/licenses/by/4.0/",
+            "is_free" : "free",
+            "key" : "CC-BY-4.0",
+            "label" : "Creative Commons Attribution 4.0 International",
+            "lang" : "en",
+            "license_url" : "https://creativecommons.org/licenses/by/4.0",
+            "notice" : {
+               "need_modified_flag" : 1,
+               "title" : {
+                  "dir" : "auto",
+                  "lang" : "",
+                  "value" : "愛媛県 宇和島市 町字マスター（フルセット）",
+                  "writing_mode" : "horizontal-tb"
+               }
+            },
+            "source_type" : "package",
+            "source_url" : "https://dataset.address-br.digital.go.jp/api/feed/dcat-us/1.1.json",
+            "type" : "license",
+            "writing_mode" : "horizontal-tb"
+         },
+         {
+            "dir" : "auto",
+            "is_free" : "unknown",
+            "key" : "-ddsd-unknown",
+            "lang" : "",
+            "source_type" : "site",
+            "source_url" : "https://www.digital.go.jp/policies/base_registry_address_tos",
+            "type" : "site_terms",
+            "writing_mode" : "horizontal-tb"
+         },
+         {
+            "dir" : "ltr",
+            "is_free" : "neutral",
+            "key" : "-ddsd-disclaimer",
+            "lang" : "ja",
+            "notice" : {
+               "template" : {
+                  "dir" : "ltr",
+                  "lang" : "ja",
+                  "value" : "これらの法的な表示はソフトウェアにより機械的に抽出・生成したものです。ソフトウェアの制作者はその正確性、完全性、その他を一切保証しません。",
+                  "writing_mode" : "horizontal-tb"
+               }
+            },
+            "source_type" : "sniffer",
+            "type" : "disclaimer",
+            "writing_mode" : "horizontal-tb"
+         }
+      ]
+   },
+   "length" : 44120,
+   "mirrorzip" : {
+      "length" : 13900,
+      "set" : "nonfree-1",
+      "sha256" : "d0d5603a13c6e9a75175517962d60e400aad5dc2c0d068797e4a6106d3a4e10d"
+   },
+   "package" : {
+      "author" : "",
+      "desc" : "",
+      "org" : "",
+      "page_url" : "https://dataset.address-br.digital.go.jp/documents/a2372ca106c94fd1b7c750968787d896",
+      "tags" : [
+      ],
+      "time" : 1797756838.21303,
+      "title" : "愛媛県 宇和島市 町字マスター（フルセット）"
+   },
+   "ref_key_text" : "6\u001C5960130fd8eec67e58ba71d71060498dd7cd04a29d7db21038f2961afffbaedf\u001Cunknown\u001C0\u001C1"
+}

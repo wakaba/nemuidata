@@ -1,0 +1,103 @@
+{
+   "broken" : 1,
+   "files" : {
+      "file:url:https://data.address-br.digital.go.jp/mt_town/city/mt_town_city112194.csv.zip" : {
+         "desc" : "",
+         "mime" : "application/zip",
+         "time" : 1773181180,
+         "title" : "ArcGIS GeoService",
+         "type" : "file",
+         "url" : "https://data.address-br.digital.go.jp/mt_town/city/mt_town_city112194.csv.zip"
+      },
+      "meta:dcat-us.json" : {
+         "desc" : "",
+         "length" : 1457,
+         "mime" : "application/json",
+         "sha256" : "bfffb148818f1aab9deb217448b3d75e25a51c9e6674dc9b8cd271f594d48d0a",
+         "title" : "埼玉県 上尾市 町字マスター",
+         "type" : "meta",
+         "url" : "https://www.arcgis.com/home/item.html?id=3e3f3ee7e3a2475d916ac7b25784d146"
+      },
+      "meta:landing.html" : {
+         "desc" : "",
+         "length" : 42530,
+         "mime" : "text/html; charset=utf-8",
+         "sha256" : "c2621210069f96bc36a3007246eae15a88fa6a7be708147caf9707a5e94ad3a2",
+         "time" : 1797756741,
+         "title" : "",
+         "type" : "meta",
+         "url" : "https://dataset.address-br.digital.go.jp/documents/3e3f3ee7e3a2475d916ac7b25784d146"
+      }
+   },
+   "legal" : {
+      "is_free" : "unknown",
+      "legal" : [
+         {
+            "dir" : "ltr",
+            "full_url" : "https://creativecommons.org/licenses/by/4.0/",
+            "is_free" : "free",
+            "key" : "CC-BY-4.0",
+            "label" : "Creative Commons Attribution 4.0 International",
+            "lang" : "en",
+            "license_url" : "https://creativecommons.org/licenses/by/4.0",
+            "notice" : {
+               "need_modified_flag" : 1,
+               "title" : {
+                  "dir" : "auto",
+                  "lang" : "",
+                  "value" : "埼玉県 上尾市 町字マスター",
+                  "writing_mode" : "horizontal-tb"
+               }
+            },
+            "source_type" : "package",
+            "source_url" : "https://dataset.address-br.digital.go.jp/api/feed/dcat-us/1.1.json",
+            "type" : "license",
+            "writing_mode" : "horizontal-tb"
+         },
+         {
+            "dir" : "auto",
+            "is_free" : "unknown",
+            "key" : "-ddsd-unknown",
+            "lang" : "",
+            "source_type" : "site",
+            "source_url" : "https://www.digital.go.jp/policies/base_registry_address_tos",
+            "type" : "site_terms",
+            "writing_mode" : "horizontal-tb"
+         },
+         {
+            "dir" : "ltr",
+            "is_free" : "neutral",
+            "key" : "-ddsd-disclaimer",
+            "lang" : "ja",
+            "notice" : {
+               "template" : {
+                  "dir" : "ltr",
+                  "lang" : "ja",
+                  "value" : "これらの法的な表示はソフトウェアにより機械的に抽出・生成したものです。ソフトウェアの制作者はその正確性、完全性、その他を一切保証しません。",
+                  "writing_mode" : "horizontal-tb"
+               }
+            },
+            "source_type" : "sniffer",
+            "type" : "disclaimer",
+            "writing_mode" : "horizontal-tb"
+         }
+      ]
+   },
+   "length" : 43987,
+   "mirrorzip" : {
+      "length" : 13785,
+      "set" : "nonfree-1",
+      "sha256" : "81dcb7f9f690caf0d52775b974f8216f784d94d59c55d3f044e9ccde6350e403"
+   },
+   "package" : {
+      "author" : "",
+      "desc" : "",
+      "org" : "",
+      "page_url" : "https://dataset.address-br.digital.go.jp/documents/3e3f3ee7e3a2475d916ac7b25784d146",
+      "tags" : [
+      ],
+      "time" : 1797756743.05358,
+      "title" : "埼玉県 上尾市 町字マスター"
+   },
+   "ref_key_text" : "6\u001Ce27b937c5c8d3aa4dbd476c7034dd4e9cd8aaa81a75ccde8f92a29704ecffabe\u001Cunknown\u001C0\u001C1"
+}

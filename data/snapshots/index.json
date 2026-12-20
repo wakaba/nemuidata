@@ -27,9 +27,7 @@
          "site_name" : "dataset.address-br.digital.go.jp",
          "site_opts" : {
             "tags" : [
-               "ABR",
-               "デジタル庁",
-               "日本"
+               "abr"
             ]
          },
          "site_type" : "dcatus"

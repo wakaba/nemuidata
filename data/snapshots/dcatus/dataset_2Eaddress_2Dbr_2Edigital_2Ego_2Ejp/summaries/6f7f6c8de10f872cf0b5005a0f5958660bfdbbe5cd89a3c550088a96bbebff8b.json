@@ -1,0 +1,103 @@
+{
+   "broken" : 1,
+   "files" : {
+      "file:url:https://data.address-br.digital.go.jp/mt_town/city/mt_town_city233617.csv.zip" : {
+         "desc" : "",
+         "mime" : "application/zip",
+         "time" : 1795903989,
+         "title" : "ArcGIS GeoService",
+         "type" : "file",
+         "url" : "https://data.address-br.digital.go.jp/mt_town/city/mt_town_city233617.csv.zip"
+      },
+      "meta:dcat-us.json" : {
+         "desc" : "",
+         "length" : 1466,
+         "mime" : "application/json",
+         "sha256" : "d1e4acc1bffce4d764189328acac66211230ab953a682eef8c4d480ccabbb4a1",
+         "title" : "愛知県 丹羽郡大口町 町字マスター",
+         "type" : "meta",
+         "url" : "https://www.arcgis.com/home/item.html?id=099c58b596c642e5b46355cec3f23baf"
+      },
+      "meta:landing.html" : {
+         "desc" : "",
+         "length" : 42557,
+         "mime" : "text/html; charset=utf-8",
+         "sha256" : "214d318b9052f6b426b8c6dc505bb972e623711a5e8c1121d576da7c3970e568",
+         "time" : 1797756689,
+         "title" : "",
+         "type" : "meta",
+         "url" : "https://dataset.address-br.digital.go.jp/documents/099c58b596c642e5b46355cec3f23baf"
+      }
+   },
+   "legal" : {
+      "is_free" : "unknown",
+      "legal" : [
+         {
+            "dir" : "ltr",
+            "full_url" : "https://creativecommons.org/licenses/by/4.0/",
+            "is_free" : "free",
+            "key" : "CC-BY-4.0",
+            "label" : "Creative Commons Attribution 4.0 International",
+            "lang" : "en",
+            "license_url" : "https://creativecommons.org/licenses/by/4.0",
+            "notice" : {
+               "need_modified_flag" : 1,
+               "title" : {
+                  "dir" : "auto",
+                  "lang" : "",
+                  "value" : "愛知県 丹羽郡大口町 町字マスター",
+                  "writing_mode" : "horizontal-tb"
+               }
+            },
+            "source_type" : "package",
+            "source_url" : "https://dataset.address-br.digital.go.jp/api/feed/dcat-us/1.1.json",
+            "type" : "license",
+            "writing_mode" : "horizontal-tb"
+         },
+         {
+            "dir" : "auto",
+            "is_free" : "unknown",
+            "key" : "-ddsd-unknown",
+            "lang" : "",
+            "source_type" : "site",
+            "source_url" : "https://www.digital.go.jp/policies/base_registry_address_tos",
+            "type" : "site_terms",
+            "writing_mode" : "horizontal-tb"
+         },
+         {
+            "dir" : "ltr",
+            "is_free" : "neutral",
+            "key" : "-ddsd-disclaimer",
+            "lang" : "ja",
+            "notice" : {
+               "template" : {
+                  "dir" : "ltr",
+                  "lang" : "ja",
+                  "value" : "これらの法的な表示はソフトウェアにより機械的に抽出・生成したものです。ソフトウェアの制作者はその正確性、完全性、その他を一切保証しません。",
+                  "writing_mode" : "horizontal-tb"
+               }
+            },
+            "source_type" : "sniffer",
+            "type" : "disclaimer",
+            "writing_mode" : "horizontal-tb"
+         }
+      ]
+   },
+   "length" : 44023,
+   "mirrorzip" : {
+      "length" : 13837,
+      "set" : "nonfree-1",
+      "sha256" : "552e61e865df20776843a8de043a5b52512fa4ef807f7d95444826149123edee"
+   },
+   "package" : {
+      "author" : "",
+      "desc" : "",
+      "org" : "",
+      "page_url" : "https://dataset.address-br.digital.go.jp/documents/099c58b596c642e5b46355cec3f23baf",
+      "tags" : [
+      ],
+      "time" : 1797756691.79673,
+      "title" : "愛知県 丹羽郡大口町 町字マスター"
+   },
+   "ref_key_text" : "6\u001C0762a7570b5ec8bb19e23504c6c03a10be19372c3ac3f444287b03237bb72071\u001Cunknown\u001C0\u001C1"
+}

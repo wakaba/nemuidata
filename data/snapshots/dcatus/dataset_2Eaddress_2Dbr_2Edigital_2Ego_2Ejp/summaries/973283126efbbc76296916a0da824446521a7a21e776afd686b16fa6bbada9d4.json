@@ -1,0 +1,103 @@
+{
+   "broken" : 1,
+   "files" : {
+      "file:url:https://data.address-br.digital.go.jp/mt_town/pref/mt_town_pref06.csv.zip" : {
+         "desc" : "",
+         "mime" : "application/zip",
+         "time" : 1797632369,
+         "title" : "ArcGIS GeoService",
+         "type" : "file",
+         "url" : "https://data.address-br.digital.go.jp/mt_town/pref/mt_town_pref06.csv.zip"
+      },
+      "meta:dcat-us.json" : {
+         "desc" : "",
+         "length" : 1387,
+         "mime" : "application/json",
+         "sha256" : "1716447de881b5771c88ec682e534923224604616a5b7a447b4aa4c16cc41917",
+         "title" : "山形県 町字マスター",
+         "type" : "meta",
+         "url" : "https://www.arcgis.com/home/item.html?id=e7214b1c717c47df95847c3353e88840"
+      },
+      "meta:landing.html" : {
+         "desc" : "",
+         "length" : 42500,
+         "mime" : "text/html; charset=utf-8",
+         "sha256" : "1f3cefa194f86fa258d9fc8b568371c3e7fa99247f4cd79e485b948cbd97a3a6",
+         "time" : 1797756827,
+         "title" : "",
+         "type" : "meta",
+         "url" : "https://dataset.address-br.digital.go.jp/documents/e7214b1c717c47df95847c3353e88840"
+      }
+   },
+   "legal" : {
+      "is_free" : "unknown",
+      "legal" : [
+         {
+            "dir" : "ltr",
+            "full_url" : "https://creativecommons.org/licenses/by/4.0/",
+            "is_free" : "free",
+            "key" : "CC-BY-4.0",
+            "label" : "Creative Commons Attribution 4.0 International",
+            "lang" : "en",
+            "license_url" : "https://creativecommons.org/licenses/by/4.0",
+            "notice" : {
+               "need_modified_flag" : 1,
+               "title" : {
+                  "dir" : "auto",
+                  "lang" : "",
+                  "value" : "山形県 町字マスター",
+                  "writing_mode" : "horizontal-tb"
+               }
+            },
+            "source_type" : "package",
+            "source_url" : "https://dataset.address-br.digital.go.jp/api/feed/dcat-us/1.1.json",
+            "type" : "license",
+            "writing_mode" : "horizontal-tb"
+         },
+         {
+            "dir" : "auto",
+            "is_free" : "unknown",
+            "key" : "-ddsd-unknown",
+            "lang" : "",
+            "source_type" : "site",
+            "source_url" : "https://www.digital.go.jp/policies/base_registry_address_tos",
+            "type" : "site_terms",
+            "writing_mode" : "horizontal-tb"
+         },
+         {
+            "dir" : "ltr",
+            "is_free" : "neutral",
+            "key" : "-ddsd-disclaimer",
+            "lang" : "ja",
+            "notice" : {
+               "template" : {
+                  "dir" : "ltr",
+                  "lang" : "ja",
+                  "value" : "これらの法的な表示はソフトウェアにより機械的に抽出・生成したものです。ソフトウェアの制作者はその正確性、完全性、その他を一切保証しません。",
+                  "writing_mode" : "horizontal-tb"
+               }
+            },
+            "source_type" : "sniffer",
+            "type" : "disclaimer",
+            "writing_mode" : "horizontal-tb"
+         }
+      ]
+   },
+   "length" : 43887,
+   "mirrorzip" : {
+      "length" : 13712,
+      "set" : "nonfree-1",
+      "sha256" : "64ab621291f4c3fb76f518d1cbc88d21c377bdfe9b9ed590dc4043d443535308"
+   },
+   "package" : {
+      "author" : "",
+      "desc" : "",
+      "org" : "",
+      "page_url" : "https://dataset.address-br.digital.go.jp/documents/e7214b1c717c47df95847c3353e88840",
+      "tags" : [
+      ],
+      "time" : 1797756829.61,
+      "title" : "山形県 町字マスター"
+   },
+   "ref_key_text" : "6\u001Cab27daf7142b2e9236015ae94204d5d6837df05fdd67f63f5b4f724fd5b72579\u001Cunknown\u001C0\u001C1"
+}

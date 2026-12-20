@@ -1,0 +1,25 @@
+{
+   "source" : {
+      "files" : {
+         "file:url:https://data.address-br.digital.go.jp/mt_parcel/city/mt_parcel_city075647.csv.zip" : {
+            "skip" : 1
+         },
+         "meta:dcat-us.json" : {
+            "sha256" : "2f85f700325c7d0fb5d772e925087dc0b49ceb4c3711900c8d6376bc7e629a10"
+         },
+         "meta:landing.html" : {
+            "sha256" : "3a09faa9ae37cbec029e9f55cbba0685594a48116dd3001548b451a70355ed57"
+         },
+         "package" : {
+         }
+      },
+      "id" : "https://www.arcgis.com/home/item.html?id=b87a61f408814f0c8f02605201d76d71",
+      "skip_other_files" : 1,
+      "source" : {
+         "type" : "single",
+         "url" : "https://dataset.address-br.digital.go.jp/api/feed/dcat-us/1.1.json"
+      },
+      "type" : "dcatus"
+   },
+   "type" : "packref"
+}

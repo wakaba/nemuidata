@@ -1,0 +1,103 @@
+{
+   "broken" : 1,
+   "files" : {
+      "file:url:https://data.address-br.digital.go.jp/mt_town/city/mt_town_city131164.csv.zip" : {
+         "desc" : "",
+         "mime" : "application/zip",
+         "time" : 1773181393,
+         "title" : "ArcGIS GeoService",
+         "type" : "file",
+         "url" : "https://data.address-br.digital.go.jp/mt_town/city/mt_town_city131164.csv.zip"
+      },
+      "meta:dcat-us.json" : {
+         "desc" : "",
+         "length" : 1457,
+         "mime" : "application/json",
+         "sha256" : "e0bb57ec5cb84178c79d425d3b2eb72530dddab11d170a67d67f3dbb565c3e3c",
+         "title" : "東京都 豊島区 町字マスター",
+         "type" : "meta",
+         "url" : "https://www.arcgis.com/home/item.html?id=bf2f2c5a93194f9c98068801f714d90c"
+      },
+      "meta:landing.html" : {
+         "desc" : "",
+         "length" : 42530,
+         "mime" : "text/html; charset=utf-8",
+         "sha256" : "64c8a2a5a7449d3291cc4bd93fcae99ba1d7096d481c939909b646c8fc5e18f8",
+         "time" : 1797756819,
+         "title" : "",
+         "type" : "meta",
+         "url" : "https://dataset.address-br.digital.go.jp/documents/bf2f2c5a93194f9c98068801f714d90c"
+      }
+   },
+   "legal" : {
+      "is_free" : "unknown",
+      "legal" : [
+         {
+            "dir" : "ltr",
+            "full_url" : "https://creativecommons.org/licenses/by/4.0/",
+            "is_free" : "free",
+            "key" : "CC-BY-4.0",
+            "label" : "Creative Commons Attribution 4.0 International",
+            "lang" : "en",
+            "license_url" : "https://creativecommons.org/licenses/by/4.0",
+            "notice" : {
+               "need_modified_flag" : 1,
+               "title" : {
+                  "dir" : "auto",
+                  "lang" : "",
+                  "value" : "東京都 豊島区 町字マスター",
+                  "writing_mode" : "horizontal-tb"
+               }
+            },
+            "source_type" : "package",
+            "source_url" : "https://dataset.address-br.digital.go.jp/api/feed/dcat-us/1.1.json",
+            "type" : "license",
+            "writing_mode" : "horizontal-tb"
+         },
+         {
+            "dir" : "auto",
+            "is_free" : "unknown",
+            "key" : "-ddsd-unknown",
+            "lang" : "",
+            "source_type" : "site",
+            "source_url" : "https://www.digital.go.jp/policies/base_registry_address_tos",
+            "type" : "site_terms",
+            "writing_mode" : "horizontal-tb"
+         },
+         {
+            "dir" : "ltr",
+            "is_free" : "neutral",
+            "key" : "-ddsd-disclaimer",
+            "lang" : "ja",
+            "notice" : {
+               "template" : {
+                  "dir" : "ltr",
+                  "lang" : "ja",
+                  "value" : "これらの法的な表示はソフトウェアにより機械的に抽出・生成したものです。ソフトウェアの制作者はその正確性、完全性、その他を一切保証しません。",
+                  "writing_mode" : "horizontal-tb"
+               }
+            },
+            "source_type" : "sniffer",
+            "type" : "disclaimer",
+            "writing_mode" : "horizontal-tb"
+         }
+      ]
+   },
+   "length" : 43987,
+   "mirrorzip" : {
+      "length" : 13791,
+      "set" : "nonfree-1",
+      "sha256" : "9cd3ddbe4817a5d5f79a5230a0eb7b4dc22bbfaa7912f0240299bb56f26bc847"
+   },
+   "package" : {
+      "author" : "",
+      "desc" : "",
+      "org" : "",
+      "page_url" : "https://dataset.address-br.digital.go.jp/documents/bf2f2c5a93194f9c98068801f714d90c",
+      "tags" : [
+      ],
+      "time" : 1797756820.90264,
+      "title" : "東京都 豊島区 町字マスター"
+   },
+   "ref_key_text" : "6\u001C084920313348237f527ab879c110206282ed6e4a5483846fb04ba583b435ed93\u001Cunknown\u001C0\u001C1"
+}

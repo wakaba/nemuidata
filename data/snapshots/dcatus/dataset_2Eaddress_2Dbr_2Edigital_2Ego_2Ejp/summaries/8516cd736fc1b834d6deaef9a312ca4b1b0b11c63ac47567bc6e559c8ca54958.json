@@ -1,0 +1,103 @@
+{
+   "broken" : 1,
+   "files" : {
+      "file:url:https://data.address-br.digital.go.jp/mt_town/city/mt_town_city111040.csv.zip" : {
+         "desc" : "",
+         "mime" : "application/zip",
+         "time" : 1773181135,
+         "title" : "ArcGIS GeoService",
+         "type" : "file",
+         "url" : "https://data.address-br.digital.go.jp/mt_town/city/mt_town_city111040.csv.zip"
+      },
+      "meta:dcat-us.json" : {
+         "desc" : "",
+         "length" : 1472,
+         "mime" : "application/json",
+         "sha256" : "2c3b53b623655257bc2eb81dd2dce53b69ef175b27344427d86d643b3911a1fe",
+         "title" : "埼玉県 さいたま市見沼区 町字マスター",
+         "type" : "meta",
+         "url" : "https://www.arcgis.com/home/item.html?id=1a680c4234dc42d7b009de1d63678746"
+      },
+      "meta:landing.html" : {
+         "desc" : "",
+         "length" : 42575,
+         "mime" : "text/html; charset=utf-8",
+         "sha256" : "8c8fa9a289ceeb1fdac67198fbde2e222e23f1d35493752529ec841df414c02a",
+         "time" : 1797756732,
+         "title" : "",
+         "type" : "meta",
+         "url" : "https://dataset.address-br.digital.go.jp/documents/1a680c4234dc42d7b009de1d63678746"
+      }
+   },
+   "legal" : {
+      "is_free" : "unknown",
+      "legal" : [
+         {
+            "dir" : "ltr",
+            "full_url" : "https://creativecommons.org/licenses/by/4.0/",
+            "is_free" : "free",
+            "key" : "CC-BY-4.0",
+            "label" : "Creative Commons Attribution 4.0 International",
+            "lang" : "en",
+            "license_url" : "https://creativecommons.org/licenses/by/4.0",
+            "notice" : {
+               "need_modified_flag" : 1,
+               "title" : {
+                  "dir" : "auto",
+                  "lang" : "",
+                  "value" : "埼玉県 さいたま市見沼区 町字マスター",
+                  "writing_mode" : "horizontal-tb"
+               }
+            },
+            "source_type" : "package",
+            "source_url" : "https://dataset.address-br.digital.go.jp/api/feed/dcat-us/1.1.json",
+            "type" : "license",
+            "writing_mode" : "horizontal-tb"
+         },
+         {
+            "dir" : "auto",
+            "is_free" : "unknown",
+            "key" : "-ddsd-unknown",
+            "lang" : "",
+            "source_type" : "site",
+            "source_url" : "https://www.digital.go.jp/policies/base_registry_address_tos",
+            "type" : "site_terms",
+            "writing_mode" : "horizontal-tb"
+         },
+         {
+            "dir" : "ltr",
+            "is_free" : "neutral",
+            "key" : "-ddsd-disclaimer",
+            "lang" : "ja",
+            "notice" : {
+               "template" : {
+                  "dir" : "ltr",
+                  "lang" : "ja",
+                  "value" : "これらの法的な表示はソフトウェアにより機械的に抽出・生成したものです。ソフトウェアの制作者はその正確性、完全性、その他を一切保証しません。",
+                  "writing_mode" : "horizontal-tb"
+               }
+            },
+            "source_type" : "sniffer",
+            "type" : "disclaimer",
+            "writing_mode" : "horizontal-tb"
+         }
+      ]
+   },
+   "length" : 44047,
+   "mirrorzip" : {
+      "length" : 13858,
+      "set" : "nonfree-1",
+      "sha256" : "f00c3c7e4974e8e2d1f1bb6418c4b505b50e92516d7ccc6ac0bcfa03637b369d"
+   },
+   "package" : {
+      "author" : "",
+      "desc" : "",
+      "org" : "",
+      "page_url" : "https://dataset.address-br.digital.go.jp/documents/1a680c4234dc42d7b009de1d63678746",
+      "tags" : [
+      ],
+      "time" : 1797756734.51136,
+      "title" : "埼玉県 さいたま市見沼区 町字マスター"
+   },
+   "ref_key_text" : "6\u001Ce81c65a35f74d70e05422c694f01dfaca513ee56fbe047ca59f0df904eef4a9f\u001Cunknown\u001C0\u001C1"
+}

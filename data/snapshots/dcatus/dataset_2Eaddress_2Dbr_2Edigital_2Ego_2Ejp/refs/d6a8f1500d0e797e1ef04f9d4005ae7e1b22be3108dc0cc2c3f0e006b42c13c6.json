@@ -1,0 +1,25 @@
+{
+   "source" : {
+      "files" : {
+         "file:url:https://data.address-br.digital.go.jp/mt_town/city/mt_town_city212016.csv.zip" : {
+            "skip" : 1
+         },
+         "meta:dcat-us.json" : {
+            "sha256" : "546f77eb67caf6fc87687b8f4440185e3392678437c3e7d88bf3cc14b88adf1d"
+         },
+         "meta:landing.html" : {
+            "sha256" : "57b521cf32b7e9fa4bbb8b18ccf3f864e2c2049dbc45398ca6085e63896d073b"
+         },
+         "package" : {
+         }
+      },
+      "id" : "https://www.arcgis.com/home/item.html?id=09fb30e20ac640a8a73935a1e7aa1b4b",
+      "skip_other_files" : 1,
+      "source" : {
+         "type" : "single",
+         "url" : "https://dataset.address-br.digital.go.jp/api/feed/dcat-us/1.1.json"
+      },
+      "type" : "dcatus"
+   },
+   "type" : "packref"
+}
